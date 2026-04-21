@@ -1,247 +1,119 @@
-<!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
-<a name="readme-top"></a>
-<!--
-*** Thanks for checking out the Best-README-Template. If you have a suggestion
-*** that would make this better, please fork the repo and create a pull request
-*** or simply open an issue with the tag "enhancement".
-*** Don't forget to give the project a star!
-*** Thanks again! Now go create something AMAZING! :D
--->
+# Crazymaze
 
+A Python-based maze generation and visualization tool that implements various maze generation algorithms.
 
+## Overview
 
-<!-- PROJECT SHIELDS -->
-<!--
-*** I'm using markdown "reference style" links for readability.
-*** Reference links are enclosed in brackets [ ] instead of parentheses ( ).
-*** See the bottom of this document for the declaration of the reference variables
-*** for contributors-url, forks-url, etc. This is an optional, concise syntax you may use.
-*** https://www.markdownguide.org/basic-syntax/#reference-style-links
--->
-[![Contributors][contributors-shield]][contributors-url]
-[![Forks][forks-shield]][forks-url]
-[![Stargazers][stars-shield]][stars-url]
-[![Issues][issues-shield]][issues-url]
-[![MIT License][license-shield]][license-url]
-[![LinkedIn][linkedin-shield]][linkedin-url]
+Crazymaze is an interactive project for generating, visualizing, and exploring mazes using different algorithmic approaches. The project is organized into modular components for easy extension and experimentation with maze generation algorithms.
 
+## Project Structure
 
+```
+crazymaze/
+├── crazymaze.py              # Main entry point
+├── codebank/                 # Core implementation
+│   ├── src_logic/            # Algorithm logic and controllers
+│   ├── src_interface/        # UI and visualization
+│   ├── src_scriptrunner/     # Script execution engine
+│   └── logger/               # Logging utilities
+├── scriptbank/               # Maze generation algorithm scripts
+├── databank/                 # Data files and configurations
+├── imagebank/                # Image assets and logos
+└── logbank/                  # Runtime logs
+```
 
-<!-- PROJECT LOGO -->
-<br />
-<div align="center">
-  <a href="https://github.com/aswarbs/crazymaze">
-    <img src="imagebank/logo_light.png" alt="Logo" width="500" height="90">
-  </a>
+## Features
 
-<h3 align="center">Crazymaze</h3>
+- **Multiple Maze Generation Algorithms**: Implements various algorithms like Prim's algorithm
+- **Interactive Visualization**: Visual representation of maze generation in real-time
+- **Modular Architecture**: Easy to add new maze generation algorithms
+- **Script-based Algorithm Runner**: Execute custom maze generation scripts
+- **Logging System**: Comprehensive logging for debugging and analysis
 
-  <p align="center">
-    project_description
-    <br />
-    <a href="https://github.com/aswarbs/crazymaze"><strong>Explore the docs »</strong></a>
-    <br />
-    <br />
-    <a href="https://github.com/aswarbs/crazymaze">View Demo</a>
-    ·
-    <a href="https://github.com/aswarbs/crazymaze/issues">Report Bug</a>
-    ·
-    <a href="https://github.com/aswarbs/crazymaze/issues">Request Feature</a>
-  </p>
-</div>
-
-
-
-<!-- TABLE OF CONTENTS -->
-<details>
-  <summary>Table of Contents</summary>
-  <ol>
-    <li>
-      <a href="#about-the-project">About The Project</a>
-      <ul>
-        <li><a href="#built-with">Built With</a></li>
-      </ul>
-    </li>
-    <li>
-      <a href="#getting-started">Getting Started</a>
-      <ul>
-        <li><a href="#prerequisites">Prerequisites</a></li>
-        <li><a href="#installation">Installation</a></li>
-      </ul>
-    </li>
-    <li><a href="#usage">Usage</a></li>
-    <li><a href="#roadmap">Roadmap</a></li>
-    <li><a href="#contributing">Contributing</a></li>
-    <li><a href="#license">License</a></li>
-    <li><a href="#contact">Contact</a></li>
-    <li><a href="#acknowledgments">Acknowledgments</a></li>
-  </ol>
-</details>
-
-
-
-<!-- ABOUT THE PROJECT -->
-## About The Project
-
-[![Product Name Screen Shot][product-screenshot]](https://example.com)
-
-Here's a blank template to get started: To avoid retyping too much info. Do a search and replace with your text editor for the following: `aswarbs`, `crazymaze`, `twitter_handle`, `linkedin_username`, `email_client`, `email`, `Crazymaze`, `project_description`
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-### Built With
-
-* [![Next][Next.js]][Next-url]
-* [![React][React.js]][React-url]
-* [![Vue][Vue.js]][Vue-url]
-* [![Angular][Angular.io]][Angular-url]
-* [![Svelte][Svelte.dev]][Svelte-url]
-* [![Laravel][Laravel.com]][Laravel-url]
-* [![Bootstrap][Bootstrap.com]][Bootstrap-url]
-* [![JQuery][JQuery.com]][JQuery-url]
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- GETTING STARTED -->
 ## Getting Started
-
-This is an example of how you may give instructions on setting up your project locally.
-To get a local copy up and running follow these simple example steps.
 
 ### Prerequisites
 
-This is an example of how to list things you need to use the software and how to install them.
-* npm
-  ```sh
-  npm install npm@latest -g
-  ```
+- Python 3.7 or higher
+- Required Python libraries (see requirements below)
 
 ### Installation
 
-1. Get a free API Key at [https://example.com](https://example.com)
-2. Clone the repo
-   ```sh
-   git clone https://github.com/aswarbs/crazymaze.git
-   ```
-3. Install NPM packages
-   ```sh
-   npm install
-   ```
-4. Enter your API in `config.js`
-   ```js
-   const API_KEY = 'ENTER YOUR API';
-   ```
+1. Clone the repository:
+```bash
+git clone https://github.com/aswarbs/crazymaze.git
+cd crazymaze
+```
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+2. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
 
+### Usage
 
+Run the main application:
+```bash
+python crazymaze.py
+```
 
-<!-- USAGE EXAMPLES -->
-## Usage
+This will:
+1. Scan the `scriptbank/crazy_maze_scripts` directory for available algorithms
+2. Execute the Prim's maze generation algorithm on a 5x5 grid
+3. Launch the interactive visualization interface
 
-Use this space to show useful examples of how a project can be used. Additional screenshots, code examples and demos work well in this space. You may also link to more resources.
+## Maze Generation Algorithms
 
-_For more examples, please refer to the [Documentation](https://example.com)_
+Algorithms are stored as scripts in `scriptbank/crazy_maze_scripts/`. Current implementations include:
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+- **Prim's Algorithm** (`prim.py`): A randomized version of Prim's minimum spanning tree algorithm
 
+## Project Components
 
+### codebank/
+- **src_logic**: Core maze generation and control logic
+- **src_interface**: GUI and visualization components
+- **src_scriptrunner**: Dynamic script discovery and execution
+- **logger**: Centralized logging configuration
 
-<!-- ROADMAP -->
-## Roadmap
+### Directory Bank Organization
 
-- [ ] Feature 1
-- [ ] Feature 2
-- [ ] Feature 3
-    - [ ] Nested Feature
+- `scriptbank/`: Custom algorithm implementations
+- `databank/`: Configuration files and data
+- `imagebank/`: Logos and image assets
+- `logbank/`: Runtime logs and debug information
 
-See the [open issues](https://github.com/aswarbs/crazymaze/issues) for a full list of proposed features (and known issues).
+## Architecture
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+The application follows a modular architecture:
 
+1. **Script Scanner**: Discovers available maze algorithms
+2. **Script Runner**: Executes algorithms with specified parameters
+3. **Controller**: Manages the core logic and coordinates between components
+4. **UI Controller**: Handles visualization and user interaction
 
-
-<!-- CONTRIBUTING -->
 ## Contributing
 
-Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+Contributions are welcome! To add new maze generation algorithms:
 
-If you have a suggestion that would make this better, please fork the repo and create a pull request. You can also simply open an issue with the tag "enhancement".
-Don't forget to give the project a star! Thanks again!
+1. Create a new Python script in `scriptbank/crazy_maze_scripts/`
+2. Implement your maze generation algorithm
+3. Test it with the script runner
+4. Submit a pull request with documentation
 
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- LICENSE -->
 ## License
 
-Distributed under the MIT License. See `LICENSE.txt` for more information.
+This project is licensed under the MIT License - see the LICENSE file for details.
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- CONTACT -->
 ## Contact
 
-Your Name - [@twitter_handle](https://twitter.com/twitter_handle) - email@email_client.com
+For questions or suggestions, please open an issue on the GitHub repository.
 
-Project Link: [https://github.com/aswarbs/crazymaze](https://github.com/aswarbs/crazymaze)
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- ACKNOWLEDGMENTS -->
 ## Acknowledgments
 
-* []()
-* []()
-* []()
+- Based on classic maze generation algorithms from computer science
+- Built with Python's modular architecture principles
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+---
 
-
-
-<!-- MARKDOWN LINKS & IMAGES -->
-<!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-[contributors-shield]: https://img.shields.io/github/contributors/aswarbs/crazymaze.svg?style=for-the-badge
-[contributors-url]: https://github.com/aswarbs/crazymaze/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/aswarbs/crazymaze.svg?style=for-the-badge
-[forks-url]: https://github.com/aswarbs/crazymaze/network/members
-[stars-shield]: https://img.shields.io/github/stars/aswarbs/crazymaze.svg?style=for-the-badge
-[stars-url]: https://github.com/aswarbs/crazymaze/stargazers
-[issues-shield]: https://img.shields.io/github/issues/aswarbs/crazymaze.svg?style=for-the-badge
-[issues-url]: https://github.com/aswarbs/crazymaze/issues
-[license-shield]: https://img.shields.io/github/license/aswarbs/crazymaze.svg?style=for-the-badge
-[license-url]: https://github.com/aswarbs/crazymaze/blob/master/LICENSE.txt
-[linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
-[linkedin-url]: https://linkedin.com/in/linkedin_username
-[product-screenshot]: images/screenshot.png
-[Next.js]: https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white
-[Next-url]: https://nextjs.org/
-[React.js]: https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB
-[React-url]: https://reactjs.org/
-[Vue.js]: https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D
-[Vue-url]: https://vuejs.org/
-[Angular.io]: https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white
-[Angular-url]: https://angular.io/
-[Svelte.dev]: https://img.shields.io/badge/Svelte-4A4A55?style=for-the-badge&logo=svelte&logoColor=FF3E00
-[Svelte-url]: https://svelte.dev/
-[Laravel.com]: https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white
-[Laravel-url]: https://laravel.com
-[Bootstrap.com]: https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white
-[Bootstrap-url]: https://getbootstrap.com
-[JQuery.com]: https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white
-[JQuery-url]: https://jquery.com 
+**Happy Maze Generating! 🎲🔑**
